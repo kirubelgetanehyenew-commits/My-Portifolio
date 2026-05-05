@@ -1,0 +1,177 @@
+/* General Page Styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #e0f7fa, #fce4ec);
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Card Styling */
+.card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  padding: 2rem;
+  margin: 1.5rem;
+  max-width: 900px;
+  width: 95%;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Profile */
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 40%;
+  margin-bottom: 10px;
+  border: 3px solid #4db6ac;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.tagline {
+  font-weight: bold;
+  color: #4db6ac;
+}
+.phone {
+  margin: 5px 0;
+  font-style: italic;
+}
+
+/* About */
+.about-text {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #37474f;
+}
+
+/* Skills Icons */
+.skills-icons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 20px;
+  margin-top: 1rem;
+}
+.skills-icons i {
+  font-size: 2.5rem;
+  padding: 15px;
+  border-radius: 30px;
+  background: #e2aaaa;
+  transition: transform 0.2s, background 0.2s;
+}
+.skills-icons i:hover {
+  transform: scale(1.2);
+  background: #4db6ac;
+  color: white;
+}
+
+/* Projects */
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+.project {
+  background: #e3e3e9;
+  border-radius: 100px;
+  padding: 1rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.project h3 {
+  margin: 0.5rem 0;
+}
+.project a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #da1096;
+  text-decoration: none;
+  font-weight: bold;
+}
+.project a:hover {
+  text-decoration: underline;
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 20px auto;
+}
+form input, form textarea, form button {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+form input:focus, form textarea:focus {
+  border-color: #4db6ac;
+  box-shadow: 0 0 5px #4db6ac;
+}
+
+/* Attractive Send Button */
+form button {
+  background: linear-gradient(45deg, #4db6ac, #81c784);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  padding: 12px;
+  font-size: 1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+form button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(77, 182, 172, 0.6);
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 15px;
+}
+.social-icons a {
+  font-size: 2rem;
+  transition: transform 0.3s, color 0.3s;
+}
+
+/* Individual platform colors */
+.social-icons .github { color: #000; }
+.social-icons .twitter { color: #1DA1F2; }
+.social-icons .instagram { 
+  background: radial-gradient(circle at 30% 30%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.social-icons .linkedin { color: #0077B5; }
+.social-icons .telegram { color: #0088cc; }
+
+.social-icons a:hover {
+  transform: scale(1.3);
+  filter: brightness(1.2);
+}
+.about-text {
+  max-width: 700px;
+  margin: 1rem auto;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #37474f;
+  font-style: italic;
+}
+
+.card h2 {
+  color: #4db6ac;
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  border-radius: 100px;
+}
